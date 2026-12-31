@@ -2,71 +2,92 @@
 
 # Emirhan Ayyıldız
 
-**Software Developer · Web Engineering · Developer Tools · Applied AI**
+**Independent Software Developer · Web Engineering · Developer Tools · Language Tooling**
 
-I build browser applications, developer tools, and language-related software. My current focus is JavaScript/TypeScript, practical product engineering, API integration, testing, and clear technical documentation.
+I design and build web applications, developer tools, and experimental software projects. I’m particularly interested in programming-language design, practical AI integrations, browser technologies, and reliable software delivery.
 
-[GitHub](https://github.com/emirhanayyildiz) · [GökRadar](https://gokradar.vercel.app) · [Featured projects](#featured-projects)
+[GitHub](https://github.com/emirhanayyildiz) · [GökRadar](https://gokradar.vercel.app) · [Explore my repositories](https://github.com/emirhanayyildiz?tab=repositories)
 
 </div>
 
 ---
 
-## Featured projects
+## About
 
-| Project | Scope | Technologies | Demo / status |
+- Building independent software projects from idea to implementation.
+- Exploring language tooling, browser runtimes, and developer experience.
+- Working with JavaScript, TypeScript, Python, and modern web technologies.
+- Improving projects through testing, documentation, debugging, and iteration.
+- Interested in open-source collaboration and constructive code review.
+
+## Selected projects
+
+| Project | What it does | Stack | Links |
 |---|---|---|---|
-| **[Luma Studio](https://github.com/emirhanayyildiz/luma-studio)** | Declarative Web UI language with tokenizer, parser, AST compiler, and standalone JavaScript runtime. | JavaScript · Language tooling · Runtime design | [Browser playground](https://luma-studio-playground.vercel.app/) · [Build workflow](https://github.com/emirhanayyildiz/luma-studio/actions) |
-| **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | AI-assisted coding workspace for editing and previewing web projects. | React · TypeScript · TanStack · Vite · Supabase | [Repository](https://github.com/emirhanayyildiz/codepilot) · [CI status](https://github.com/emirhanayyildiz/codepilot/actions) |
-| **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | Bilingual search interface with a web relay, local shortcuts, history, and settings. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live website](https://nexsearchh.vercel.app/) |
-| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and crawler-discovery resources for the GökRadar website; this repository is not the full website application. | Technical SEO · XML · Web metadata | [Live website](https://gokradar.vercel.app/) |
-| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Browser dashboard for recent global earthquakes and the International Space Station's position. | HTML5 · Canvas · JavaScript · Public APIs | [Live application](https://georadar-live.vercel.app/) |
-| **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | Browser-based camera and image-effects studio with client-side Canvas processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live application](https://pikselcam-live.vercel.app/) |
+| **[Luma Studio](https://github.com/emirhanayyildiz/luma-studio)** | Experimental declarative web UI language and browser IDE, with a tokenizer, parser, AST compiler, and standalone runtime. | JavaScript · Language tooling · Web APIs | [Playground](https://luma-studio-playground.vercel.app/) · [CI](https://github.com/emirhanayyildiz/luma-studio/actions) |
+| **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | AI-assisted coding workspace for creating, editing, and previewing web projects. | React · TypeScript · TanStack · Vite · Supabase | [Live demo](https://codepilot-ai-psi-seven.vercel.app/) · [Repository](https://github.com/emirhanayyildiz/codepilot) |
+| **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | Bilingual search experience with a web relay, shortcuts, history, and browser-based settings. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live app](https://nexsearchh.vercel.app/) |
+| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Browser dashboard visualizing recent global earthquakes and the International Space Station's position. | HTML5 · Canvas · JavaScript · Public APIs | [Live app](https://georadar-live.vercel.app/) |
+| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and machine-readable discovery resources for the GökRadar website. | Web standards · SEO · XML | [Website](https://gokradar.vercel.app/) |
+| **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | Browser-based camera and image-effects studio with client-side image processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live app](https://pikselcam-live.vercel.app/) |
 
-## Engineering focus
+Other experiments include [BeatStudio](https://github.com/emirhanayyildiz/beatstudio), a browser-based audio synthesizer, and [AI Status Hub](https://github.com/study8677/ai-status-hub), an open-source project I have contributed to.
 
-- **Languages:** JavaScript, TypeScript, Python, HTML, CSS
-- **Frontend:** React, Vite, responsive browser applications
-- **Backend & integrations:** REST APIs, Node.js, Supabase, Cloudflare Workers
-- **Engineering practices:** Git, code review, debugging, automated testing, CI, technical documentation
-- **Deployment:** Vercel
+## Technical toolkit
 
-## Current quality signals
+**Languages**
 
-- **Luma Studio:** Latest GitHub Actions installer workflow completed successfully, including Windows, macOS, and Android APK jobs. [View workflow](https://github.com/emirhanayyildiz/luma-studio/actions)
-- **GökRadar:** Latest Pages build and deployment workflow completed successfully. [View workflow](https://github.com/emirhanayyildiz/gokradar/actions)
-- **CodePilot:** The latest CI run passed 33 tests and ESLint, but its production build failed because the route imports a missing `ChatWindow` component. This is a known outstanding issue, not a green build. [View failed run](https://github.com/emirhanayyildiz/codepilot/actions/runs/51961968127)
-- **NexSearch, GeoRadar, and PikselKamera:** No recent GitHub Actions run was found during this profile review; this does not by itself mean the applications are broken.
+JavaScript · TypeScript · Python · HTML · CSS
+
+**Frontend & browser**
+
+React · Vite · TanStack · Canvas · WebRTC · Web Audio API
+
+**Backend & integrations**
+
+Node.js · REST APIs · Supabase · Cloudflare Workers
+
+**Engineering workflow**
+
+Git · GitHub · Automated testing · CI workflows · Debugging · Code review · Technical documentation
+
+**Deployment**
+
+Vercel · GitHub Pages · Cloudflare
 
 ## Open-source contributions
 
+I contribute bug fixes and regression tests to projects maintained by other developers.
+
 | Project | Contribution | Status |
 |---|---|---|
-| [AI Status Hub #29](https://github.com/study8677/ai-status-hub/pull/29) | Fixed filtering of timestamp-resolved Statuspage incidents and added regression tests. | **Merged** |
-| [Browser Sense #52](https://github.com/Veer376/browser-sense/pull/52) | Fixed the copy-button timer after repeated clicks. | **Merged** |
+| [AI Status Hub #29](https://github.com/study8677/ai-status-hub/pull/29) | Fixed filtering for timestamp-resolved Statuspage incidents and added regression tests. | **Merged** |
+| [Browser Sense #52](https://github.com/Veer376/browser-sense/pull/52) | Fixed copy-button timer behavior after repeated clicks. | **Merged** |
 | [Stopdeck #38](https://github.com/tohar241/stopdeck/pull/38) | Prevented duplicate workspace-history entries during navigation. | Open |
 | [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351) | Restored animation error state after navigating back and added regression coverage. | Open |
 
-Merged means accepted by the repository maintainers. Open contributions are proposals and are not presented as accepted work.
+Merged contributions have been accepted by maintainers. Open pull requests are proposals and are not presented as accepted work.
 
 ## Learning & credentials
 
-- Software engineering assessment certificate — issued by **Science of Apps**. [Verify certificate](https://scienceofapps.com/certification/verify/?id=SOA-MCSE-UUHT-2UAP)
-- Git and GitHub Proficiency — **Science of Apps**. [Verify certificate](https://scienceofapps.com/certification/verify/?id=SOA-GIT-F98B-EHBY)
-- REST API Testing — **Science of Apps**. [Verify certificate](https://scienceofapps.com/certification/verify/?id=SOA-REST-W5KT-4Z2E)
-- Copilot training — **BTK Akademi**. Certificate ID: `789d281a-f09e-489a-99b8-40a5f2268f9a`
-- Turkish Defence Industry Ecosystem — **BTK Akademi / Savunma Sanayii Akademi**. Certificate ID: `16447f15-c376-417a-8e8d-f281dfbb8ed7`
+- **Science of Apps** — Software Engineering Assessment. [Verify](https://scienceofapps.com/certification/verify/?id=SOA-MCSE-UUHT-2UAP)
+- **Science of Apps** — Git and GitHub Proficiency. [Verify](https://scienceofapps.com/certification/verify/?id=SOA-GIT-F98B-EHBY)
+- **Science of Apps** — REST API Testing. [Verify](https://scienceofapps.com/certification/verify/?id=SOA-REST-W5KT-4Z2E)
+- **BTK Akademi** — Copilot training. Certificate ID: `789d281a-f09e-489a-99b8-40a5f2268f9a`
+- **BTK Akademi / Savunma Sanayii Akademi** — Turkish Defence Industry Ecosystem. Certificate ID: `16447f15-c376-417a-8e8d-f281dfbb8ed7`
 
-## Engineering approach
+## How I work
 
-1. Define a small, testable problem.
-2. Implement changes in reviewable increments.
-3. Run tests and builds; report failures honestly.
-4. Document setup, limitations, and decisions.
-5. Deploy and improve from feedback.
+1. Understand the problem and define a testable scope.
+2. Build in small, reviewable increments.
+3. Validate behavior with tests and production builds.
+4. Document setup, limitations, and technical decisions.
+5. Iterate based on evidence and feedback.
+
+---
 
 <div align="center">
 
-*Build carefully. Test honestly. Keep learning.*
+*Build thoughtfully. Test rigorously. Learn continuously.*
 
 </div>
