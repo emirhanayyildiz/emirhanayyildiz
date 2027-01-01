@@ -4,7 +4,7 @@
 
 **Independent Software Developer · Web Engineering · AI Developer Tools**
 
-I build web applications, developer tools, and practical browser-based software. My current project focus is CodePilot, NexSearch, GeoRadar, and GökRadar, with an emphasis on maintainable code, automated testing, and clear documentation.
+I build web applications, developer tools, and practical browser-based software. My current project focus is LUMA Studio, CodePilot, NexSearch, GeoRadar, and GökRadar, with an emphasis on maintainable code, automated testing, and clear documentation.
 
 [Portfolio / GökRadar](https://gokradar.com.tr) · [GitHub](https://github.com/emirhanayyildiz) · [Repositories](https://github.com/emirhanayyildiz?tab=repositories)
 
@@ -16,12 +16,12 @@ I build web applications, developer tools, and practical browser-based software.
 
 | Project | What it does | Stack | Demo / details |
 |---|---|---|---|
+| **[LUMA Studio](https://github.com/emirhanayyildiz/luma-studio)** | Experimental declarative web UI language, runtime, and browser IDE. | JavaScript · Web APIs · Language tooling | [Playground](https://luma-studio-playground.vercel.app/) · [CI](https://github.com/emirhanayyildiz/luma-studio/actions) |
 | **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | AI-assisted workspace for creating, editing, and previewing web projects. | React · TypeScript · TanStack · Vite · AI SDK | [Preview (access restricted)](https://codepilot-ai-psi-seven.vercel.app/) · [CI](https://github.com/emirhanayyildiz/codepilot/actions) |
 | **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | Bilingual search experience with a web relay, shortcuts, and browser-local history. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live app](https://nexsearchh.vercel.app/) · [CI](https://github.com/emirhanayyildiz/nexsearch/actions) |
 | **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Live browser visualization of global earthquakes and the International Space Station. | HTML5 · Canvas · JavaScript · Public APIs | [Live app](https://georadar-live.vercel.app/) · [CI](https://github.com/emirhanayyildiz/georadar/actions) |
 | **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and machine-readable discovery resources for a live website. | Web standards · SEO · XML | [Website](https://gokradar.com.tr/) · [CI](https://github.com/emirhanayyildiz/gokradar/actions) |
 | **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | Browser-based camera and image-effects studio with local canvas processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live app](https://pikselcam-live.vercel.app/) · [CI](https://github.com/emirhanayyildiz/pikselcam/actions) |
-| **[Luma Studio](https://github.com/emirhanayyildiz/luma-studio)** | Experimental declarative web UI language, runtime, and browser IDE. | JavaScript · Web APIs · Language tooling | [Playground](https://luma-studio-playground.vercel.app/) · [CI](https://github.com/emirhanayyildiz/luma-studio/actions) |
 
 ## Verified engineering checks
 
@@ -29,11 +29,12 @@ Latest checked GitHub Actions runs on 1 January 2027:
 
 | Repository | Workflow result |
 |---|---|
-| [CodePilot](https://github.com/emirhanayyildiz/codepilot/actions) | Passed |
-| [NexSearch](https://github.com/emirhanayyildiz/nexsearch/actions) | Passed |
-| [GeoRadar](https://github.com/emirhanayyildiz/georadar/actions) | Passed |
-| [GökRadar](https://github.com/emirhanayyildiz/gokradar/actions) | Passed |
-| [PikselKamera](https://github.com/emirhanayyildiz/pikselcam/actions) | Passed |
+| [LUMA Studio](https://github.com/emirhanayyildiz/luma-studio/actions) | Unit/browser CI and installer workflow passed; extended compatibility workflow was still running at audit time. |
+| [CodePilot](https://github.com/emirhanayyildiz/codepilot/actions) | Passed: automated tests with coverage, ESLint, production build, and TypeScript check. |
+| [NexSearch](https://github.com/emirhanayyildiz/nexsearch/actions) | Passed: offline checks and static-site build validation. |
+| [GeoRadar](https://github.com/emirhanayyildiz/georadar/actions) | Passed: CI and security regression checks. |
+| [GökRadar](https://github.com/emirhanayyildiz/gokradar/actions) | Passed: SEO resource validation. |
+| [PikselKamera](https://github.com/emirhanayyildiz/pikselcam/actions) | Passed: CI checks. |
 
 - Automated CI workflows for core applications and utility projects.
 - Regression tests for browser behavior, local data handling, and security-sensitive input paths.
