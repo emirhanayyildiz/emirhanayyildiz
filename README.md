@@ -19,9 +19,15 @@ I build browser-based developer tools, web applications, and experimental langua
 | **[Luma Studio](https://github.com/emirhanayyildiz/luma-studio)** | Experimental declarative web UI language, compiler pipeline, standalone runtime, and browser IDE. | JavaScript · Web APIs · Language tooling | [Playground](https://luma-studio-playground.vercel.app/) · [CI](https://github.com/emirhanayyildiz/luma-studio/actions) |
 | **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | AI-assisted workspace for creating, editing, and previewing web projects. | React · TypeScript · TanStack · Vite · AI SDK | [Live demo](https://codepilot-ai-psi-seven.vercel.app/) · [CI](https://github.com/emirhanayyildiz/codepilot/actions) |
 | **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | Bilingual search experience with a web relay, shortcuts, and browser-local history. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live app](https://nexsearchh.vercel.app/) |
-| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Live browser visualization of global earthquakes and the International Space Station. | HTML5 · Canvas · JavaScript · Public APIs | [Live app](https://georadar-live.vercel.app/) |
-| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and machine-readable discovery resources for a live website. | Web standards · SEO · XML | [Website](https://gokradar.vercel.app/) |
-| **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | Browser-based camera and image-effects studio with local canvas processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live app](https://pikselcam-live.vercel.app/) |
+| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Live browser visualization of global earthquakes and the International Space Station. | HTML5 · Canvas · JavaScript · Public APIs | [Live app](https://georadar-live.vercel.app/) · [CI](https://github.com/emirhanayyildiz/georadar/actions) |
+| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and machine-readable discovery resources for a live website. | Web standards · SEO · XML | [Website](https://gokradar.vercel.app/) · [CI](https://github.com/emirhanayyildiz/gokradar/actions) |
+| **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | Browser-based camera and image-effects studio with local canvas processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live app](https://pikselcam-live.vercel.app/) · [CI](https://github.com/emirhanayyildiz/pikselcam/actions) |
+
+## Engineering quality
+
+- Automated CI workflows for core applications and utility projects.
+- Regression tests for parser/runtime behavior, browser UI behavior, local data handling, and security-sensitive input paths.
+- Build and compatibility checks for browser, desktop and mobile targets where configured.
 
 ## Engineering focus
 
