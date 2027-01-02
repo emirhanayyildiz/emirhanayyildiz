@@ -2,71 +2,75 @@
 
 # Emirhan Ayyıldız
 
-**Independent Software Developer · Web Engineering · AI Developer Tools**
+**Independent Software Developer · Web Engineering · Developer Tools**
 
-I build web applications, developer tools, and practical browser-based software. My current project focus is CodePilot, NexSearch, GeoRadar, and GökRadar, with an emphasis on maintainable code, automated testing, and clear documentation.
+I build browser-based applications, developer tools, and experimental language/runtime systems. My work focuses on practical product development, maintainable architecture, automated validation, and clear technical documentation.
 
-[Portfolio / GökRadar](https://gokradar.com.tr) · [GitHub](https://github.com/emirhanayyildiz) · [Repositories](https://github.com/emirhanayyildiz?tab=repositories)
+[Portfolio — GökRadar](https://gokradar.com.tr) · [GitHub repositories](https://github.com/emirhanayyildiz?tab=repositories)
 
 </div>
 
 ---
 
-## Featured projects
+## Featured work
 
-| Project | What it does | Stack | Demo / details |
+| Project | Overview | Technologies | Status / Demo |
 |---|---|---|---|
-| **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | AI-assisted workspace for creating, editing, and previewing web projects. | React · TypeScript · TanStack · Vite · AI SDK | [Preview (access restricted)](https://codepilot-ai-psi-seven.vercel.app/) · [CI](https://github.com/emirhanayyildiz/codepilot/actions) |
-| **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | Bilingual search experience with a web relay, shortcuts, and browser-local history. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live app](https://nexsearchh.vercel.app/) · [CI](https://github.com/emirhanayyildiz/nexsearch/actions) |
-| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Live browser visualization of global earthquakes and the International Space Station. | HTML5 · Canvas · JavaScript · Public APIs | [Live app](https://georadar-live.vercel.app/) · [CI](https://github.com/emirhanayyildiz/georadar/actions) |
-| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and machine-readable discovery resources for a live website. | Web standards · SEO · XML | [Website](https://gokradar.com.tr/) · [CI](https://github.com/emirhanayyildiz/gokradar/actions) |
+| **[LUMA Studio](https://github.com/emirhanayyildiz/luma-studio)** | Experimental declarative web UI language, tokenizer/parser/AST pipeline, JavaScript runtime, and browser IDE. | JavaScript · Language tooling · Web APIs · Playwright | [Playground](https://luma-studio-playground.vercel.app/) · [CI](https://github.com/emirhanayyildiz/luma-studio/actions) |
+| **[CodePilot](https://github.com/emirhanayyildiz/codepilot)** | AI-assisted coding workspace for creating, editing, and previewing web projects. | React · TypeScript · TanStack · Vite · AI SDK · Supabase | [Repository](https://github.com/emirhanayyildiz/codepilot) · [CI](https://github.com/emirhanayyildiz/codepilot/actions) · Preview currently access-protected |
+| **[NexSearch](https://github.com/emirhanayyildiz/nexsearch)** | Turkish/English search experience with a Cloudflare Worker relay, shortcuts, and browser-local history. | HTML · CSS · JavaScript · Python · Node.js · Cloudflare Workers | [Live app](https://nexsearchh.vercel.app/) · [CI](https://github.com/emirhanayyildiz/nexsearch/actions) |
+| **[GeoRadar](https://github.com/emirhanayyildiz/georadar)** | Browser visualization for recent global earthquakes and the International Space Station. | HTML5 · Canvas · JavaScript · Public APIs | [Live app](https://georadar-live.vercel.app/) · [CI](https://github.com/emirhanayyildiz/georadar/actions) |
+| **[GökRadar](https://github.com/emirhanayyildiz/gokradar)** | Technical SEO and machine-readable discovery resources for a live website. | Web standards · XML · SEO · GitHub Actions | [Website](https://gokradar.com.tr/) · [CI](https://github.com/emirhanayyildiz/gokradar/actions) |
 | **[PikselKamera](https://github.com/emirhanayyildiz/pikselcam)** | Browser-based camera and image-effects studio with local canvas processing. | HTML5 · Canvas · JavaScript · WebRTC | [Live app](https://pikselcam-live.vercel.app/) · [CI](https://github.com/emirhanayyildiz/pikselcam/actions) |
-| **[Luma Studio](https://github.com/emirhanayyildiz/luma-studio)** | Experimental declarative web UI language, runtime, and browser IDE. | JavaScript · Web APIs · Language tooling | [Playground](https://luma-studio-playground.vercel.app/) · [CI](https://github.com/emirhanayyildiz/luma-studio/actions) |
 
-## Verified engineering checks
+## Engineering practices
 
-Latest checked GitHub Actions runs on 1 January 2027:
+- Automated checks for syntax, tests, type safety, linting, builds, and selected browser behavior.
+- Small, reviewable changes through branches and pull requests.
+- Regression tests for security-sensitive input handling and browser resource lifecycles.
+- Architecture notes that document system boundaries, trade-offs, setup, and known limitations.
+- Explicitly distinguish passing checks, historical test results, and work that remains unverified.
 
-| Repository | Workflow result |
-|---|---|
-| [CodePilot](https://github.com/emirhanayyildiz/codepilot/actions) | Passed |
-| [NexSearch](https://github.com/emirhanayyildiz/nexsearch/actions) | Passed |
-| [GeoRadar](https://github.com/emirhanayyildiz/georadar/actions) | Passed |
-| [GökRadar](https://github.com/emirhanayyildiz/gokradar/actions) | Passed |
-| [PikselKamera](https://github.com/emirhanayyildiz/pikselcam/actions) | Passed |
+### Current validation snapshot
 
-- Automated CI workflows for core applications and utility projects.
-- Regression tests for browser behavior, local data handling, and security-sensitive input paths.
-- Build and compatibility checks for supported targets.
-- Documented setup instructions, environment variables, and known limitations.
+The links below show live workflow history; check them for the latest result rather than relying on a static badge or an old run.
 
-## Engineering focus
-
-- **Languages:** JavaScript, TypeScript, Python, HTML, CSS
-- **Frontend:** React, Vite, TanStack, Canvas, WebRTC
-- **Backend & integration:** Node.js, REST APIs, Supabase, Cloudflare Workers
-- **Workflow:** Git, automated tests, CI, debugging, code review, technical documentation
-- **Deployment:** Vercel, Cloudflare
+| Repository | Main CI / deployment | Additional validation |
+|---|---|---|
+| LUMA Studio | [Workflow runs](https://github.com/emirhanayyildiz/luma-studio/actions) | [Extended compatibility](https://github.com/emirhanayyildiz/luma-studio/actions/workflows/extended-compat.yml) — latest inspected Android emulator job was blocked by runner resource pressure; browser and desktop jobs passed |
+| CodePilot | [Workflow runs](https://github.com/emirhanayyildiz/codepilot/actions) | Tests · TypeScript · lint · production build |
+| NexSearch | [Workflow runs](https://github.com/emirhanayyildiz/nexsearch/actions) | Node/Python checks · static site build |
+| GökRadar | [Workflow runs](https://github.com/emirhanayyildiz/gokradar/actions) | SEO resource validation · Pages deployment |
+| GeoRadar | [Workflow runs](https://github.com/emirhanayyildiz/georadar/actions) | Syntax and security regression checks |
+| PikselKamera | [Workflow runs](https://github.com/emirhanayyildiz/pikselcam/actions) | Camera lifecycle regression checks |
 
 ## Open-source contributions
 
-Selected pull requests from work on independent projects and repositories maintained by other developers:
+Selected merged pull requests:
 
-| Project / PR | Contribution | Outcome |
-|---|---|---|
-| [AI Status Hub #29](https://github.com/study8677/ai-status-hub/pull/29) | Fixed filtering of incidents with resolution timestamps and added regression tests. | Merged |
-| [Browser Sense #52](https://github.com/Veer376/browser-sense/pull/52) | Fixed copy-button timer behavior after repeated clicks. | Merged |
-| [Shipli #17](https://github.com/lueli11/shipli/pull/17) | Added a bilingual custom error page with retry and navigation behavior. | Merged |
-| [Still #5](https://github.com/kart747/still/pull/5) | Added a contributing guide. | Merged |
-| [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351) | Restored animation error behavior after returning to an avatar. | Merged |
+| Project / PR | Contribution |
+|---|---|
+| [AI Status Hub #29](https://github.com/study8677/ai-status-hub/pull/29) | Fixed filtering of incidents with resolution timestamps and added regression tests. |
+| [Browser Sense #52](https://github.com/Veer376/browser-sense/pull/52) | Fixed copy-button timer behavior after repeated clicks. |
+| [Shipli #17](https://github.com/lueli11/shipli/pull/17) | Added a bilingual custom error page with retry and navigation behavior. |
+| [Still #5](https://github.com/kart747/still/pull/5) | Added a contributing guide. |
+| [Rocketbox Three.js #351](https://github.com/ch-bas/rocketbox-threejs/pull/351) | Restored animation error behavior after returning to an avatar. |
 
-## How I approach projects
+## Technology focus
 
-1. Define the user problem and a testable scope.
-2. Choose the simplest architecture that supports the required behavior.
-3. Build in small, reviewable increments.
-4. Validate with automated checks and document known limitations.
-5. Improve based on test results and review feedback.
+- **Languages:** JavaScript, TypeScript, Python, HTML, CSS
+- **Frontend:** React, Vite, TanStack, Canvas, WebRTC
+- **Backend & integrations:** Node.js, REST APIs, Supabase, Cloudflare Workers
+- **Engineering:** Git, automated testing, CI, debugging, code review, technical documentation
+- **Deployment:** Vercel, Cloudflare, GitHub Actions
+
+## Working principles
+
+1. Start with a concrete user problem and a testable scope.
+2. Prefer the simplest architecture that meets the requirements.
+3. Make changes in small, reviewable increments.
+4. Validate behavior with automated checks and inspect failures.
+5. Document limitations instead of overstating readiness.
 
 ---
 
