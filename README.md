@@ -64,6 +64,19 @@ Selected merged pull requests:
 - **Engineering:** Git, automated testing, CI, debugging, code review, technical documentation
 - **Deployment:** Vercel, Cloudflare, GitHub Actions
 
+## Repository governance
+
+Project-level contribution and security guidance is available in the flagship repositories:
+
+| Project | Contribution guide | Security policy |
+|---|---|---|
+| LUMA Studio | [CONTRIBUTING.md](https://github.com/emirhanayyildiz/luma-studio/blob/main/CONTRIBUTING.md) | [SECURITY.md](https://github.com/emirhanayyildiz/luma-studio/blob/main/SECURITY.md) |
+| CodePilot | [CONTRIBUTING.md](https://github.com/emirhanayyildiz/codepilot/blob/main/CONTRIBUTING.md) | [SECURITY.md](https://github.com/emirhanayyildiz/codepilot/blob/main/SECURITY.md) |
+| NexSearch | [CONTRIBUTING.md](https://github.com/emirhanayyildiz/nexsearch/blob/master/CONTRIBUTING.md) | [SECURITY.md](https://github.com/emirhanayyildiz/nexsearch/blob/master/SECURITY.md) |
+| GökRadar | [CONTRIBUTING.md](https://github.com/emirhanayyildiz/gokradar/blob/main/CONTRIBUTING.md) | [SECURITY.md](https://github.com/emirhanayyildiz/gokradar/blob/main/SECURITY.md) |
+| GeoRadar | [CONTRIBUTING.md](https://github.com/emirhanayyildiz/georadar/blob/main/CONTRIBUTING.md) | [SECURITY.md](https://github.com/emirhanayyildiz/georadar/blob/main/SECURITY.md) |
+| PikselKamera | [CONTRIBUTING.md](https://github.com/emirhanayyildiz/pikselcam/blob/main/CONTRIBUTING.md) | [SECURITY.md](https://github.com/emirhanayyildiz/pikselcam/blob/main/SECURITY.md) |
+
 ## Working principles
 
 1. Start with a concrete user problem and a testable scope.
